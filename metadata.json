@@ -1,0 +1,8 @@
+
+{
+  "name": "3D Print Pro Calc",
+  "description": "Professional 3D printing cost calculator with Arabic/English support and invoice generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
